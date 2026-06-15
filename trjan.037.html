@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>PROTOCOL 78.09</title>
+
+<style>
+body {
+  margin: 0;
+  background: black;
+  color: #00ffcc;
+  font-family: monospace;
+  overflow: hidden;
+}
+
+.glitch {
+  text-align: center;
+  font-size: 28px;
+  margin-top: 20px;
+  animation: flicker 0.1s infinite;
+}
+
+@keyframes flicker {
+  0% { opacity: 1; }
+  50% { opacity: 0.3; }
+  100% { opacity: 1; }
+}
+
+.screen {
+  margin: 20px;
+  border: 1px solid #00ffcc;
+  padding: 10px;
+  height: 220px;
+}
+
+.line {
+  opacity: 0;
+  animation: appear 0.4s forwards;
+}
+
+@keyframes appear {
+  to { opacity: 1; }
+}
+
+.big {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  font-size: 50px;
+  text-align: center;
+  display: none;
+  color: white;
+}
+
+.badge {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #00ffcc;
+  color: black;
+  text-align: center;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="glitch">⚠ SYSTEM ACTIVE ⚠</div>
+
+<div class="screen">
+  <div class="line" style="animation-delay:0.5s;">Loading chaos module...</div>
+  <div class="line" style="animation-delay:1s;">Injecting v-09</div>
+  <div class="line" style="animation-delay:1.5s;">Downloading files: 100%</div>
+  <div class="line" style="animation-delay:2s;">System fgt7: deleted</div>
+  <div class="line" style="animation-delay:2.5s;">Launching crack sequence...</div>
+</div>
+
+<div class="big" id="big">
+sistema aggirato<br><br>
+account clonato<br>
+contatti eliminati 
+</div>
+
+<div class="badge">SISTEMA DANNEGGIATO </div>
+
+<script>
+setTimeout(() => {
+  document.querySelector(".screen").style.display = "none";
+  document.getElementById("big").style.display = "block";
+}, 4000);
+</script>
+
+</body>
+</html>
